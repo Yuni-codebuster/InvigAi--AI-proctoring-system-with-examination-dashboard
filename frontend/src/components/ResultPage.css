@@ -1,0 +1,230 @@
+/* Result Page Styles */
+
+.result-page {
+  background-color: #f5f5f7;
+  min-height: 100vh;
+}
+
+.result-card,
+.summary-card,
+.timeline-card,
+.logs-card {
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+.score {
+  color: #7c3aed;
+  font-weight: bold;
+  font-size: 32px;
+}
+
+.status-badge {
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.summary-item:last-child {
+  border-bottom: none;
+}
+
+.summary-item span {
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.summary-item strong {
+  color: #1a1a1a;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.violation-type-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.violation-type {
+  color: #4b5563;
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Timeline Styles */
+.timeline {
+  position: relative;
+  padding: 20px 0;
+}
+
+.timeline-item {
+  display: flex;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.timeline-marker {
+  width: 12px;
+  height: 12px;
+  background-color: #7c3aed;
+  border-radius: 50%;
+  margin-right: 20px;
+  margin-top: 8px;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.1);
+}
+
+.timeline-item:first-child .timeline-marker {
+  background-color: #10b981;
+}
+
+.timeline-item:last-child::after {
+  content: none;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 5px;
+  top: 20px;
+  bottom: 0;
+  width: 2px;
+  background-color: #e5e7eb;
+}
+
+.timeline-content {
+  flex: 1;
+}
+
+.event-type {
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 4px;
+}
+
+.event-time {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+}
+
+.event-details {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+/* Logs Table */
+.logs-table {
+  overflow-x: auto;
+}
+
+.logs-table table {
+  border-collapse: collapse;
+}
+
+.logs-table th {
+  background-color: #f5f5f7;
+  padding: 12px;
+  text-align: left;
+  font-weight: 700;
+  color: #1a1a1a;
+  border-bottom: 2px solid #e5e7eb;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.logs-table td {
+  padding: 12px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #4b5563;
+}
+
+.logs-table tr:hover {
+  background-color: #f9f9fb;
+}
+
+/* Violation Percentage Styles */
+.violation-percentage {
+  background-color: #f5f3ff;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #e5deff;
+}
+
+.violation-percentage .badge {
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+/* Cheating Detection Styles */
+.cheating-status {
+  text-align: center;
+}
+
+.cheating-indicators {
+  background-color: #fef2f2;
+  padding: 12px;
+  border-left: 3px solid #ef4444;
+  border-radius: 8px;
+  margin-top: 10px;
+  border: 1px solid #fee2e2;
+  border-left: 3px solid #ef4444;
+}
+
+.indicator-item {
+  padding: 6px 0;
+  line-height: 1.5;
+  color: #7f1d1d;
+  font-size: 13px;
+}
+
+/* Final Verdict */
+.final-verdict {
+  border-left: 4px solid;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.final-verdict h5 {
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.final-verdict p {
+  margin: 0;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 3px;
+  }
+
+  .logs-table {
+    font-size: 12px;
+  }
+
+  .logs-table th,
+  .logs-table td {
+    padding: 8px;
+  }
+}

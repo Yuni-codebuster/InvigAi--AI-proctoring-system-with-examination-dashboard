@@ -1,0 +1,28 @@
+/* Auth Page Styles */
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.btn-link-custom {
+  background: none;
+  border: none;
+  color: #7c3aed;
+  cursor: pointer;
+  text-decoration: none;
+  padding: 0;
+  font-weight: 600;
+}
+
+.btn-link-custom:hover {
+  color: #6d28d9;
+  text-decoration: underline;
+}
+
+.min-vh-100 {
+  min-height: 100vh;
+}
